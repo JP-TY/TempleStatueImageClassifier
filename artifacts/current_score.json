@@ -1,12 +1,18 @@
 {
-  "headline": "fold_average",
-  "fold_a_frame_accuracy": 0.9895,
-  "fold_b_frame_accuracy": 0.8160,
-  "fold_average_frame_accuracy": 0.9028,
+  "headline": "ensemble_fold_average",
+  "fold_a_frame_accuracy": 0.9919,
+  "fold_b_frame_accuracy": 0.8210,
+  "fold_average_frame_accuracy": 0.9065,
   "fold_a_clip_majority": 1.0,
   "fold_b_clip_majority": 0.9444,
   "fold_average_clip_majority": 0.9722,
-  "note": "The real current number is the fold-average clip-swap score, 90.28%, not the original 98.95% val score. Fold A is artifacts/best.pt. Fold B is artifacts/fold_b/best.pt.",
+  "note": "The current headline is the three-member ensemble fold-average clip-swap score, 90.65%. Fold A ensemble is 99.19% (1231/1241). Fold B ensemble is 82.10% (1147/1397).",
+  "single_model_baseline": {
+    "fold_a_frame_accuracy": 0.9895,
+    "fold_b_frame_accuracy": 0.8160,
+    "fold_average_frame_accuracy": 0.9028,
+    "note": "Earlier single-model clip-swap score. Fold A is artifacts/best.pt. Fold B is artifacts/fold_b/best.pt."
+  },
   "followup": {
     "original_models_on_cleaned_frames": {
       "fold_a": 0.9915,

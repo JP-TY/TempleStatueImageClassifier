@@ -2,7 +2,7 @@
 
 Closed-set identification of 16 named temple statues plus a temple-background class.
 
-The current evaluation headline is the leave-one-clip-out fold average on the original clips: Fold A 98.95%, Fold B 81.60%, average **90.28%**.
+The current evaluation headline is the three-member ensemble fold average on the original clips: Fold A 99.19%, Fold B 82.10%, average **90.65%**. The earlier single-model fold average was 90.28%.
 
 ## Layout
 

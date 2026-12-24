@@ -37,7 +37,7 @@
     "fold_average": 0.9065,
     "fold_a_clip_majority": 1.0,
     "fold_b_clip_majority": 0.9444,
-    "note": "This is the precommitted ensemble. Fold A rose from 98.95% to 99.19%. Fold B rose from 81.60% to 82.10%. The fold average rose from 90.28% to 90.65%. Fold B seed 123 alone scored 82.68%, which is higher than the Fold B ensemble."
+    "note": "This is the headline ensemble. Fold A rose from 98.95% to 99.19%. Fold B rose from 81.60% to 82.10%. The fold average rose from 90.28% to 90.65%. Fold B seed 123 alone scored 82.68%, which is higher than the Fold B ensemble."
   },
   "deployment": {
     "note": "Both-clip members are for later inference only. Their training accuracy is not a clip-swap score.",
