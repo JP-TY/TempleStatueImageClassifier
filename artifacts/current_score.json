@@ -1,0 +1,24 @@
+{
+  "headline": "fold_average",
+  "fold_a_frame_accuracy": 0.9895,
+  "fold_b_frame_accuracy": 0.8160,
+  "fold_average_frame_accuracy": 0.9028,
+  "fold_a_clip_majority": 1.0,
+  "fold_b_clip_majority": 0.9444,
+  "fold_average_clip_majority": 0.9722,
+  "note": "The real current number is the fold-average clip-swap score, 90.28%, not the original 98.95% val score. Fold A is artifacts/best.pt. Fold B is artifacts/fold_b/best.pt.",
+  "followup": {
+    "original_models_on_cleaned_frames": {
+      "fold_a": 0.9915,
+      "fold_b": 0.8730,
+      "fold_average": 0.9322
+    },
+    "retrained_cleaned_folds": {
+      "fold_a": 0.9653,
+      "fold_b": 0.7630,
+      "fold_average": 0.8642
+    },
+    "deployment_checkpoint": "artifacts/deploy/best.pt",
+    "deployment_note": "Both-clip training accuracy is not a clip-swap score."
+  }
+}

@@ -1,0 +1,311 @@
+{
+  "overall_accuracy": 0.991941982272361,
+  "correct": 1231,
+  "total": 1241,
+  "per_class": {
+    "statue1_02": {
+      "correct": 59,
+      "total": 59,
+      "accuracy": 1.0
+    },
+    "statue1_03": {
+      "correct": 151,
+      "total": 151,
+      "accuracy": 1.0
+    },
+    "statue1_04": {
+      "correct": 69,
+      "total": 69,
+      "accuracy": 1.0
+    },
+    "statue1_05": {
+      "correct": 63,
+      "total": 64,
+      "accuracy": 0.984375
+    },
+    "statue1_06": {
+      "correct": 59,
+      "total": 59,
+      "accuracy": 1.0
+    },
+    "statue1_07": {
+      "correct": 67,
+      "total": 67,
+      "accuracy": 1.0
+    },
+    "statue1_08": {
+      "correct": 56,
+      "total": 56,
+      "accuracy": 1.0
+    },
+    "statue3_01": {
+      "correct": 58,
+      "total": 58,
+      "accuracy": 1.0
+    },
+    "statue3_02": {
+      "correct": 53,
+      "total": 53,
+      "accuracy": 1.0
+    },
+    "statue3_03": {
+      "correct": 75,
+      "total": 77,
+      "accuracy": 0.974025974025974
+    },
+    "statue3_04": {
+      "correct": 74,
+      "total": 75,
+      "accuracy": 0.9866666666666667
+    },
+    "statue3_05": {
+      "correct": 90,
+      "total": 90,
+      "accuracy": 1.0
+    },
+    "statue3_09": {
+      "correct": 44,
+      "total": 44,
+      "accuracy": 1.0
+    },
+    "statue3_10": {
+      "correct": 29,
+      "total": 29,
+      "accuracy": 1.0
+    },
+    "statue3_11": {
+      "correct": 89,
+      "total": 94,
+      "accuracy": 0.9468085106382979
+    },
+    "statue3_12": {
+      "correct": 76,
+      "total": 77,
+      "accuracy": 0.987012987012987
+    },
+    "templebackground": {
+      "correct": 119,
+      "total": 119,
+      "accuracy": 1.0
+    }
+  },
+  "confusion": {
+    "statue1_02": {
+      "statue1_02": 59
+    },
+    "statue1_03": {
+      "statue1_03": 151
+    },
+    "statue1_04": {
+      "statue1_04": 69
+    },
+    "statue1_05": {
+      "statue1_05": 63,
+      "statue1_06": 1
+    },
+    "statue1_06": {
+      "statue1_06": 59
+    },
+    "statue1_07": {
+      "statue1_07": 67
+    },
+    "statue1_08": {
+      "statue1_08": 56
+    },
+    "statue3_01": {
+      "statue3_01": 58
+    },
+    "statue3_02": {
+      "statue3_02": 53
+    },
+    "statue3_03": {
+      "statue3_03": 75,
+      "templebackground": 2
+    },
+    "statue3_04": {
+      "statue3_04": 74,
+      "statue1_06": 1
+    },
+    "statue3_05": {
+      "statue3_05": 90
+    },
+    "statue3_09": {
+      "statue3_09": 44
+    },
+    "statue3_10": {
+      "statue3_10": 29
+    },
+    "statue3_11": {
+      "statue3_11": 89,
+      "statue3_10": 5
+    },
+    "statue3_12": {
+      "statue3_12": 76,
+      "statue1_07": 1
+    },
+    "templebackground": {
+      "templebackground": 119
+    }
+  },
+  "clip_majority_accuracy": 1.0,
+  "clip_correct": 18,
+  "clip_total": 18,
+  "clips": [
+    {
+      "clip": "statue1_02/statue1_02",
+      "true": "statue1_02",
+      "majority": "statue1_02",
+      "frames": 59,
+      "correct": true
+    },
+    {
+      "clip": "statue1_03/statue1_03",
+      "true": "statue1_03",
+      "majority": "statue1_03",
+      "frames": 151,
+      "correct": true
+    },
+    {
+      "clip": "statue1_04/statue1_04",
+      "true": "statue1_04",
+      "majority": "statue1_04",
+      "frames": 69,
+      "correct": true
+    },
+    {
+      "clip": "statue1_05/statue1_05",
+      "true": "statue1_05",
+      "majority": "statue1_05",
+      "frames": 64,
+      "correct": true
+    },
+    {
+      "clip": "statue1_06/statue1_06",
+      "true": "statue1_06",
+      "majority": "statue1_06",
+      "frames": 59,
+      "correct": true
+    },
+    {
+      "clip": "statue1_07/statue1_07",
+      "true": "statue1_07",
+      "majority": "statue1_07",
+      "frames": 67,
+      "correct": true
+    },
+    {
+      "clip": "statue1_08/statue1_08",
+      "true": "statue1_08",
+      "majority": "statue1_08",
+      "frames": 56,
+      "correct": true
+    },
+    {
+      "clip": "statue3_01/statue3_01",
+      "true": "statue3_01",
+      "majority": "statue3_01",
+      "frames": 58,
+      "correct": true
+    },
+    {
+      "clip": "statue3_02/statue3_02",
+      "true": "statue3_02",
+      "majority": "statue3_02",
+      "frames": 53,
+      "correct": true
+    },
+    {
+      "clip": "statue3_03/statue3_03",
+      "true": "statue3_03",
+      "majority": "statue3_03",
+      "frames": 77,
+      "correct": true
+    },
+    {
+      "clip": "statue3_04/statue3_04",
+      "true": "statue3_04",
+      "majority": "statue3_04",
+      "frames": 75,
+      "correct": true
+    },
+    {
+      "clip": "statue3_05/statue3_05",
+      "true": "statue3_05",
+      "majority": "statue3_05",
+      "frames": 90,
+      "correct": true
+    },
+    {
+      "clip": "statue3_09/statue3_09",
+      "true": "statue3_09",
+      "majority": "statue3_09",
+      "frames": 44,
+      "correct": true
+    },
+    {
+      "clip": "statue3_10/statue3_10",
+      "true": "statue3_10",
+      "majority": "statue3_10",
+      "frames": 29,
+      "correct": true
+    },
+    {
+      "clip": "statue3_11/statue3_11",
+      "true": "statue3_11",
+      "majority": "statue3_11",
+      "frames": 94,
+      "correct": true
+    },
+    {
+      "clip": "statue3_12/statue3_12",
+      "true": "statue3_12",
+      "majority": "statue3_12",
+      "frames": 77,
+      "correct": true
+    },
+    {
+      "clip": "templebackground/background",
+      "true": "templebackground",
+      "majority": "templebackground",
+      "frames": 53,
+      "correct": true
+    },
+    {
+      "clip": "templebackground/background01",
+      "true": "templebackground",
+      "majority": "templebackground",
+      "frames": 66,
+      "correct": true
+    }
+  ],
+  "member_accuracy": [
+    0.9895245769540693,
+    0.9863013698630136,
+    0.9879129734085415
+  ],
+  "tta_flip": false,
+  "checkpoints": [
+    "artifacts/best.pt",
+    "artifacts/ensemble/fold_a/baseline_s123/best.pt",
+    "artifacts/ensemble/fold_a/baseline_s7/best.pt"
+  ],
+  "members": [
+    {
+      "checkpoint": "artifacts/best.pt",
+      "model_name": "efficientnet_b0",
+      "accuracy": 0.9895245769540693
+    },
+    {
+      "checkpoint": "artifacts/ensemble/fold_a/baseline_s123/best.pt",
+      "model_name": "efficientnet_b0",
+      "accuracy": 0.9863013698630136
+    },
+    {
+      "checkpoint": "artifacts/ensemble/fold_a/baseline_s7/best.pt",
+      "model_name": "efficientnet_b0",
+      "accuracy": 0.9879129734085415
+    }
+  ],
+  "split": "val",
+  "data_dir": "/home/jpty/Downloads/ChulaModel/base_dataset"
+}

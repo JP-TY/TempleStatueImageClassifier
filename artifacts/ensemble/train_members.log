@@ -1,0 +1,147 @@
+=== train data=/home/jpty/Downloads/ChulaModel/base_dataset out=/home/jpty/Downloads/ChulaModel/artifacts/ensemble/fold_a/efficientnet_s42 model=efficientnet_b0 seed=42 ===
+stage=head epochs=8 lr=0.001 trainable=21777
+head 01/8 train_loss=1.8853 train_acc=0.6485 val_acc=0.7607 clip_acc=0.8889
+head 02/8 train_loss=0.7850 train_acc=0.9363 val_acc=0.7969 clip_acc=0.9444
+head 03/8 train_loss=0.4711 train_acc=0.9635 val_acc=0.7631 clip_acc=0.8889
+head 04/8 train_loss=0.3497 train_acc=0.9649 val_acc=0.7929 clip_acc=0.9444
+head 05/8 train_loss=0.2659 train_acc=0.9692 val_acc=0.7929 clip_acc=0.9444
+head 06/8 train_loss=0.1989 train_acc=0.9878 val_acc=0.8276 clip_acc=1.0000
+head 07/8 train_loss=0.1791 train_acc=0.9814 val_acc=0.8453 clip_acc=1.0000
+head 08/8 train_loss=0.1452 train_acc=0.9878 val_acc=0.8348 clip_acc=1.0000
+stage=finetune epochs=12 lr=0.0001 trainable=3177517
+finetune 01/12 train_loss=0.0669 train_acc=0.9936 val_acc=0.9049 clip_acc=1.0000
+finetune 02/12 train_loss=0.0232 train_acc=0.9979 val_acc=0.9170 clip_acc=1.0000
+finetune 03/12 train_loss=0.0143 train_acc=0.9993 val_acc=0.9218 clip_acc=1.0000
+finetune 04/12 train_loss=0.0106 train_acc=0.9993 val_acc=0.9234 clip_acc=1.0000
+finetune 05/12 train_loss=0.0082 train_acc=1.0000 val_acc=0.9573 clip_acc=1.0000
+finetune 06/12 train_loss=0.0045 train_acc=1.0000 val_acc=0.9557 clip_acc=1.0000
+finetune 07/12 train_loss=0.0050 train_acc=0.9993 val_acc=0.9573 clip_acc=1.0000
+finetune 08/12 train_loss=0.0054 train_acc=1.0000 val_acc=0.9557 clip_acc=1.0000
+finetune 09/12 train_loss=0.0062 train_acc=0.9993 val_acc=0.9678 clip_acc=1.0000
+finetune 10/12 train_loss=0.0084 train_acc=0.9979 val_acc=0.9581 clip_acc=1.0000
+finetune 11/12 train_loss=0.0049 train_acc=1.0000 val_acc=0.9517 clip_acc=1.0000
+finetune 12/12 train_loss=0.0038 train_acc=1.0000 val_acc=0.9597 clip_acc=1.0000
+best val_acc=0.9678 clip_majority=1.0000 saved=/home/jpty/Downloads/ChulaModel/artifacts/ensemble/fold_a/efficientnet_s42/best.pt
+=== train data=/home/jpty/Downloads/ChulaModel/base_dataset out=/home/jpty/Downloads/ChulaModel/artifacts/ensemble/fold_a/efficientnet_s123 model=efficientnet_b0 seed=123 ===
+stage=head epochs=8 lr=0.001 trainable=21777
+head 01/8 train_loss=1.8920 train_acc=0.6285 val_acc=0.7623 clip_acc=1.0000
+head 02/8 train_loss=0.8131 train_acc=0.9313 val_acc=0.8074 clip_acc=0.9444
+head 03/8 train_loss=0.4865 train_acc=0.9506 val_acc=0.8219 clip_acc=1.0000
+head 04/8 train_loss=0.3336 train_acc=0.9664 val_acc=0.8284 clip_acc=0.9444
+head 05/8 train_loss=0.2652 train_acc=0.9742 val_acc=0.8372 clip_acc=1.0000
+head 06/8 train_loss=0.2215 train_acc=0.9778 val_acc=0.8735 clip_acc=1.0000
+head 07/8 train_loss=0.1829 train_acc=0.9785 val_acc=0.8751 clip_acc=1.0000
+head 08/8 train_loss=0.1455 train_acc=0.9885 val_acc=0.8606 clip_acc=1.0000
+stage=finetune epochs=12 lr=0.0001 trainable=3177517
+finetune 01/12 train_loss=0.0756 train_acc=0.9914 val_acc=0.9186 clip_acc=1.0000
+finetune 02/12 train_loss=0.0236 train_acc=0.9986 val_acc=0.9436 clip_acc=1.0000
+finetune 03/12 train_loss=0.0139 train_acc=0.9993 val_acc=0.9468 clip_acc=1.0000
+finetune 04/12 train_loss=0.0104 train_acc=1.0000 val_acc=0.9428 clip_acc=1.0000
+finetune 05/12 train_loss=0.0066 train_acc=0.9993 val_acc=0.9549 clip_acc=1.0000
+finetune 06/12 train_loss=0.0042 train_acc=1.0000 val_acc=0.9549 clip_acc=1.0000
+finetune 07/12 train_loss=0.0039 train_acc=0.9993 val_acc=0.9597 clip_acc=1.0000
+finetune 08/12 train_loss=0.0054 train_acc=0.9986 val_acc=0.9549 clip_acc=1.0000
+finetune 09/12 train_loss=0.0044 train_acc=1.0000 val_acc=0.9678 clip_acc=1.0000
+finetune 10/12 train_loss=0.0030 train_acc=1.0000 val_acc=0.9621 clip_acc=1.0000
+finetune 11/12 train_loss=0.0041 train_acc=0.9993 val_acc=0.9654 clip_acc=1.0000
+finetune 12/12 train_loss=0.0030 train_acc=0.9993 val_acc=0.9702 clip_acc=1.0000
+best val_acc=0.9702 clip_majority=1.0000 saved=/home/jpty/Downloads/ChulaModel/artifacts/ensemble/fold_a/efficientnet_s123/best.pt
+=== train data=/home/jpty/Downloads/ChulaModel/base_dataset out=/home/jpty/Downloads/ChulaModel/artifacts/ensemble/fold_a/mobilenet_s42 model=mobilenet_v3_small seed=42 ===
+1.3%2.5%3.8%5.1%6.4%7.6%8.9%10.2%11.4%12.7%14.0%15.3%16.5%17.8%19.1%20.3%21.6%22.9%24.2%25.4%26.7%28.0%29.2%30.5%31.8%33.1%34.3%35.6%36.9%38.2%39.4%40.7%42.0%43.2%44.5%45.8%47.1%48.3%49.6%50.9%52.1%53.4%54.7%56.0%57.2%58.5%59.8%61.0%62.3%63.6%64.9%66.1%67.4%68.7%69.9%71.2%72.5%73.8%75.0%76.3%77.6%78.8%80.1%81.4%82.7%83.9%85.2%86.5%87.7%89.0%90.3%91.6%92.8%94.1%95.4%96.7%97.9%99.2%100.0%
+Downloading: "https://download.pytorch.org/models/mobilenet_v3_small-047dcff4.pth" to /home/jpty/.cache/torch/hub/checkpoints/mobilenet_v3_small-047dcff4.pth
+stage=head epochs=8 lr=0.001 trainable=608273
+head 01/8 train_loss=1.0758 train_acc=0.7115 val_acc=0.7284 clip_acc=0.6667
+head 02/8 train_loss=0.1985 train_acc=0.9413 val_acc=0.8783 clip_acc=0.9444
+head 03/8 train_loss=0.1391 train_acc=0.9656 val_acc=0.8082 clip_acc=0.9444
+head 04/8 train_loss=0.0740 train_acc=0.9800 val_acc=0.8066 clip_acc=0.8889
+head 05/8 train_loss=0.1133 train_acc=0.9714 val_acc=0.8348 clip_acc=0.9444
+head 06/8 train_loss=0.0539 train_acc=0.9857 val_acc=0.8654 clip_acc=1.0000
+head 07/8 train_loss=0.0463 train_acc=0.9843 val_acc=0.8324 clip_acc=0.9444
+head 08/8 train_loss=0.0231 train_acc=0.9964 val_acc=0.8977 clip_acc=1.0000
+stage=finetune epochs=12 lr=0.0001 trainable=1252913
+finetune 01/12 train_loss=0.0168 train_acc=0.9979 val_acc=0.9065 clip_acc=1.0000
+finetune 02/12 train_loss=0.0108 train_acc=0.9979 val_acc=0.8952 clip_acc=1.0000
+finetune 03/12 train_loss=0.0103 train_acc=0.9986 val_acc=0.9049 clip_acc=1.0000
+finetune 04/12 train_loss=0.0048 train_acc=0.9979 val_acc=0.9017 clip_acc=1.0000
+finetune 05/12 train_loss=0.0042 train_acc=0.9993 val_acc=0.9081 clip_acc=1.0000
+finetune 06/12 train_loss=0.0028 train_acc=1.0000 val_acc=0.9347 clip_acc=1.0000
+finetune 07/12 train_loss=0.0022 train_acc=1.0000 val_acc=0.9291 clip_acc=1.0000
+finetune 08/12 train_loss=0.0016 train_acc=1.0000 val_acc=0.9259 clip_acc=1.0000
+finetune 09/12 train_loss=0.0020 train_acc=0.9993 val_acc=0.9098 clip_acc=1.0000
+finetune 10/12 train_loss=0.0032 train_acc=0.9993 val_acc=0.9275 clip_acc=1.0000
+finetune 11/12 train_loss=0.0022 train_acc=1.0000 val_acc=0.9210 clip_acc=1.0000
+finetune 12/12 train_loss=0.0021 train_acc=1.0000 val_acc=0.9371 clip_acc=1.0000
+best val_acc=0.9371 clip_majority=1.0000 saved=/home/jpty/Downloads/ChulaModel/artifacts/ensemble/fold_a/mobilenet_s42/best.pt
+=== train data=/home/jpty/Downloads/ChulaModel/artifacts/fold_b_view out=/home/jpty/Downloads/ChulaModel/artifacts/ensemble/fold_b/efficientnet_s42 model=efficientnet_b0 seed=42 ===
+stage=head epochs=8 lr=0.001 trainable=21777
+head 01/8 train_loss=1.7484 train_acc=0.7212 val_acc=0.6206 clip_acc=0.8889
+head 02/8 train_loss=0.6160 train_acc=0.9758 val_acc=0.6149 clip_acc=0.8889
+head 03/8 train_loss=0.3477 train_acc=0.9839 val_acc=0.6242 clip_acc=0.8889
+head 04/8 train_loss=0.2408 train_acc=0.9831 val_acc=0.6292 clip_acc=0.8333
+head 05/8 train_loss=0.1784 train_acc=0.9936 val_acc=0.6378 clip_acc=0.9444
+head 06/8 train_loss=0.1368 train_acc=0.9952 val_acc=0.6442 clip_acc=0.9444
+head 07/8 train_loss=0.1175 train_acc=0.9927 val_acc=0.6371 clip_acc=0.9444
+head 08/8 train_loss=0.0967 train_acc=0.9927 val_acc=0.6478 clip_acc=0.9444
+stage=finetune epochs=12 lr=0.0001 trainable=3177517
+finetune 01/12 train_loss=0.0350 train_acc=0.9984 val_acc=0.6550 clip_acc=0.9444
+finetune 02/12 train_loss=0.0140 train_acc=0.9992 val_acc=0.6550 clip_acc=0.8889
+finetune 03/12 train_loss=0.0071 train_acc=1.0000 val_acc=0.6729 clip_acc=0.9444
+finetune 04/12 train_loss=0.0048 train_acc=1.0000 val_acc=0.6736 clip_acc=0.8889
+finetune 05/12 train_loss=0.0025 train_acc=1.0000 val_acc=0.6757 clip_acc=0.9444
+finetune 06/12 train_loss=0.0018 train_acc=1.0000 val_acc=0.6793 clip_acc=0.9444
+finetune 07/12 train_loss=0.0031 train_acc=1.0000 val_acc=0.7115 clip_acc=0.9444
+finetune 08/12 train_loss=0.0018 train_acc=1.0000 val_acc=0.7001 clip_acc=0.8889
+finetune 09/12 train_loss=0.0008 train_acc=1.0000 val_acc=0.6865 clip_acc=0.8889
+finetune 10/12 train_loss=0.0010 train_acc=1.0000 val_acc=0.7101 clip_acc=0.8889
+finetune 11/12 train_loss=0.0008 train_acc=1.0000 val_acc=0.7065 clip_acc=0.8889
+finetune 12/12 train_loss=0.0009 train_acc=1.0000 val_acc=0.7029 clip_acc=0.9444
+best val_acc=0.7115 clip_majority=0.9444 saved=/home/jpty/Downloads/ChulaModel/artifacts/ensemble/fold_b/efficientnet_s42/best.pt
+=== train data=/home/jpty/Downloads/ChulaModel/artifacts/fold_b_view out=/home/jpty/Downloads/ChulaModel/artifacts/ensemble/fold_b/efficientnet_s123 model=efficientnet_b0 seed=123 ===
+stage=head epochs=8 lr=0.001 trainable=21777
+head 01/8 train_loss=1.7502 train_acc=0.7002 val_acc=0.5655 clip_acc=0.8333
+head 02/8 train_loss=0.6331 train_acc=0.9629 val_acc=0.6063 clip_acc=0.8889
+head 03/8 train_loss=0.3367 train_acc=0.9855 val_acc=0.6120 clip_acc=0.8889
+head 04/8 train_loss=0.2427 train_acc=0.9903 val_acc=0.6249 clip_acc=0.9444
+head 05/8 train_loss=0.1786 train_acc=0.9887 val_acc=0.6163 clip_acc=0.9444
+head 06/8 train_loss=0.1440 train_acc=0.9911 val_acc=0.6321 clip_acc=0.8889
+head 07/8 train_loss=0.1103 train_acc=0.9976 val_acc=0.6371 clip_acc=0.9444
+head 08/8 train_loss=0.1032 train_acc=0.9936 val_acc=0.6242 clip_acc=0.8333
+stage=finetune epochs=12 lr=0.0001 trainable=3177517
+finetune 01/12 train_loss=0.0435 train_acc=0.9968 val_acc=0.6600 clip_acc=0.8889
+finetune 02/12 train_loss=0.0157 train_acc=0.9992 val_acc=0.6607 clip_acc=0.9444
+finetune 03/12 train_loss=0.0090 train_acc=0.9992 val_acc=0.6729 clip_acc=0.8889
+finetune 04/12 train_loss=0.0043 train_acc=1.0000 val_acc=0.6865 clip_acc=0.9444
+finetune 05/12 train_loss=0.0038 train_acc=1.0000 val_acc=0.6850 clip_acc=0.9444
+finetune 06/12 train_loss=0.0029 train_acc=1.0000 val_acc=0.6922 clip_acc=0.9444
+finetune 07/12 train_loss=0.0016 train_acc=1.0000 val_acc=0.7051 clip_acc=0.8889
+finetune 08/12 train_loss=0.0034 train_acc=1.0000 val_acc=0.6850 clip_acc=0.8889
+finetune 09/12 train_loss=0.0020 train_acc=1.0000 val_acc=0.6800 clip_acc=0.9444
+finetune 10/12 train_loss=0.0026 train_acc=0.9992 val_acc=0.6951 clip_acc=0.9444
+finetune 11/12 train_loss=0.0029 train_acc=0.9992 val_acc=0.6793 clip_acc=0.9444
+finetune 12/12 train_loss=0.0024 train_acc=1.0000 val_acc=0.6743 clip_acc=0.8889
+best val_acc=0.7051 clip_majority=0.8889 saved=/home/jpty/Downloads/ChulaModel/artifacts/ensemble/fold_b/efficientnet_s123/best.pt
+=== train data=/home/jpty/Downloads/ChulaModel/artifacts/fold_b_view out=/home/jpty/Downloads/ChulaModel/artifacts/ensemble/fold_b/mobilenet_s42 model=mobilenet_v3_small seed=42 ===
+stage=head epochs=8 lr=0.001 trainable=608273
+head 01/8 train_loss=0.8534 train_acc=0.7840 val_acc=0.4868 clip_acc=0.5556
+head 02/8 train_loss=0.1290 train_acc=0.9637 val_acc=0.5777 clip_acc=0.7778
+head 03/8 train_loss=0.0552 train_acc=0.9871 val_acc=0.5741 clip_acc=0.6111
+head 04/8 train_loss=0.0416 train_acc=0.9895 val_acc=0.5920 clip_acc=0.7778
+head 05/8 train_loss=0.0337 train_acc=0.9903 val_acc=0.5777 clip_acc=0.7778
+head 06/8 train_loss=0.0418 train_acc=0.9919 val_acc=0.5977 clip_acc=0.8333
+head 07/8 train_loss=0.0909 train_acc=0.9670 val_acc=0.6006 clip_acc=0.8333
+head 08/8 train_loss=0.0590 train_acc=0.9815 val_acc=0.5433 clip_acc=0.7222
+stage=finetune epochs=12 lr=0.0001 trainable=1252913
+finetune 01/12 train_loss=0.0084 train_acc=0.9968 val_acc=0.6063 clip_acc=0.8333
+finetune 02/12 train_loss=0.0047 train_acc=0.9992 val_acc=0.6192 clip_acc=0.8333
+finetune 03/12 train_loss=0.0024 train_acc=1.0000 val_acc=0.6006 clip_acc=0.8333
+finetune 04/12 train_loss=0.0070 train_acc=0.9984 val_acc=0.6120 clip_acc=0.8889
+finetune 05/12 train_loss=0.0021 train_acc=1.0000 val_acc=0.6099 clip_acc=0.8333
+finetune 06/12 train_loss=0.0011 train_acc=1.0000 val_acc=0.6113 clip_acc=0.8333
+finetune 07/12 train_loss=0.0011 train_acc=1.0000 val_acc=0.6142 clip_acc=0.8333
+finetune 08/12 train_loss=0.0007 train_acc=1.0000 val_acc=0.6113 clip_acc=0.8333
+finetune 09/12 train_loss=0.0006 train_acc=1.0000 val_acc=0.6185 clip_acc=0.8333
+finetune 10/12 train_loss=0.0006 train_acc=1.0000 val_acc=0.6178 clip_acc=0.8333
+finetune 11/12 train_loss=0.0004 train_acc=1.0000 val_acc=0.6228 clip_acc=0.8333
+finetune 12/12 train_loss=0.0010 train_acc=1.0000 val_acc=0.6235 clip_acc=0.8333
+best val_acc=0.6235 clip_majority=0.8333 saved=/home/jpty/Downloads/ChulaModel/artifacts/ensemble/fold_b/mobilenet_s42/best.pt
+=== fold member training complete ===

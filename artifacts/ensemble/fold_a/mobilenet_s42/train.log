@@ -1,0 +1,24 @@
+Downloading: "https://download.pytorch.org/models/mobilenet_v3_small-047dcff4.pth" to /home/jpty/.cache/torch/hub/checkpoints/mobilenet_v3_small-047dcff4.pth
+stage=head epochs=8 lr=0.001 trainable=608273
+head 01/8 train_loss=1.0758 train_acc=0.7115 val_acc=0.7284 clip_acc=0.6667
+head 02/8 train_loss=0.1985 train_acc=0.9413 val_acc=0.8783 clip_acc=0.9444
+head 03/8 train_loss=0.1391 train_acc=0.9656 val_acc=0.8082 clip_acc=0.9444
+head 04/8 train_loss=0.0740 train_acc=0.9800 val_acc=0.8066 clip_acc=0.8889
+head 05/8 train_loss=0.1133 train_acc=0.9714 val_acc=0.8348 clip_acc=0.9444
+head 06/8 train_loss=0.0539 train_acc=0.9857 val_acc=0.8654 clip_acc=1.0000
+head 07/8 train_loss=0.0463 train_acc=0.9843 val_acc=0.8324 clip_acc=0.9444
+head 08/8 train_loss=0.0231 train_acc=0.9964 val_acc=0.8977 clip_acc=1.0000
+stage=finetune epochs=12 lr=0.0001 trainable=1252913
+finetune 01/12 train_loss=0.0168 train_acc=0.9979 val_acc=0.9065 clip_acc=1.0000
+finetune 02/12 train_loss=0.0108 train_acc=0.9979 val_acc=0.8952 clip_acc=1.0000
+finetune 03/12 train_loss=0.0103 train_acc=0.9986 val_acc=0.9049 clip_acc=1.0000
+finetune 04/12 train_loss=0.0048 train_acc=0.9979 val_acc=0.9017 clip_acc=1.0000
+finetune 05/12 train_loss=0.0042 train_acc=0.9993 val_acc=0.9081 clip_acc=1.0000
+finetune 06/12 train_loss=0.0028 train_acc=1.0000 val_acc=0.9347 clip_acc=1.0000
+finetune 07/12 train_loss=0.0022 train_acc=1.0000 val_acc=0.9291 clip_acc=1.0000
+finetune 08/12 train_loss=0.0016 train_acc=1.0000 val_acc=0.9259 clip_acc=1.0000
+finetune 09/12 train_loss=0.0020 train_acc=0.9993 val_acc=0.9098 clip_acc=1.0000
+finetune 10/12 train_loss=0.0032 train_acc=0.9993 val_acc=0.9275 clip_acc=1.0000
+finetune 11/12 train_loss=0.0022 train_acc=1.0000 val_acc=0.9210 clip_acc=1.0000
+finetune 12/12 train_loss=0.0021 train_acc=1.0000 val_acc=0.9371 clip_acc=1.0000
+best val_acc=0.9371 clip_majority=1.0000 saved=/home/jpty/Downloads/ChulaModel/artifacts/ensemble/fold_a/mobilenet_s42/best.pt

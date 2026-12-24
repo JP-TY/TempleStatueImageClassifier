@@ -1,0 +1,317 @@
+{
+  "overall_accuracy": 0.7630293159609121,
+  "correct": 937,
+  "total": 1228,
+  "per_class": {
+    "statue1_02": {
+      "correct": 26,
+      "total": 66,
+      "accuracy": 0.3939393939393939
+    },
+    "statue1_03": {
+      "correct": 78,
+      "total": 78,
+      "accuracy": 1.0
+    },
+    "statue1_04": {
+      "correct": 42,
+      "total": 52,
+      "accuracy": 0.8076923076923077
+    },
+    "statue1_05": {
+      "correct": 49,
+      "total": 50,
+      "accuracy": 0.98
+    },
+    "statue1_06": {
+      "correct": 96,
+      "total": 130,
+      "accuracy": 0.7384615384615385
+    },
+    "statue1_07": {
+      "correct": 90,
+      "total": 105,
+      "accuracy": 0.8571428571428571
+    },
+    "statue1_08": {
+      "correct": 25,
+      "total": 29,
+      "accuracy": 0.8620689655172413
+    },
+    "statue3_01": {
+      "correct": 53,
+      "total": 91,
+      "accuracy": 0.5824175824175825
+    },
+    "statue3_02": {
+      "correct": 51,
+      "total": 72,
+      "accuracy": 0.7083333333333334
+    },
+    "statue3_03": {
+      "correct": 41,
+      "total": 71,
+      "accuracy": 0.5774647887323944
+    },
+    "statue3_04": {
+      "correct": 46,
+      "total": 56,
+      "accuracy": 0.8214285714285714
+    },
+    "statue3_05": {
+      "correct": 95,
+      "total": 95,
+      "accuracy": 1.0
+    },
+    "statue3_09": {
+      "correct": 68,
+      "total": 86,
+      "accuracy": 0.7906976744186046
+    },
+    "statue3_10": {
+      "correct": 11,
+      "total": 73,
+      "accuracy": 0.1506849315068493
+    },
+    "statue3_11": {
+      "correct": 57,
+      "total": 57,
+      "accuracy": 1.0
+    },
+    "statue3_12": {
+      "correct": 53,
+      "total": 61,
+      "accuracy": 0.8688524590163934
+    },
+    "templebackground": {
+      "correct": 56,
+      "total": 56,
+      "accuracy": 1.0
+    }
+  },
+  "confusion": {
+    "statue1_02": {
+      "statue1_02": 26,
+      "statue3_02": 11,
+      "statue3_05": 13,
+      "templebackground": 12,
+      "statue3_12": 1,
+      "statue1_04": 1,
+      "statue3_03": 1,
+      "statue1_03": 1
+    },
+    "statue1_03": {
+      "statue1_03": 78
+    },
+    "statue1_04": {
+      "statue1_04": 42,
+      "statue1_06": 7,
+      "templebackground": 2,
+      "statue3_05": 1
+    },
+    "statue1_05": {
+      "statue1_05": 49,
+      "statue3_04": 1
+    },
+    "statue1_06": {
+      "statue3_11": 28,
+      "statue1_06": 96,
+      "statue1_05": 6
+    },
+    "statue1_07": {
+      "statue1_07": 90,
+      "statue3_09": 8,
+      "statue3_11": 4,
+      "statue1_03": 3
+    },
+    "statue1_08": {
+      "statue1_08": 25,
+      "statue1_03": 3,
+      "statue3_03": 1
+    },
+    "statue3_01": {
+      "statue1_04": 1,
+      "statue3_05": 23,
+      "statue3_01": 53,
+      "statue1_03": 13,
+      "statue3_09": 1
+    },
+    "statue3_02": {
+      "statue3_02": 51,
+      "statue3_05": 21
+    },
+    "statue3_03": {
+      "templebackground": 5,
+      "statue3_11": 2,
+      "statue3_03": 41,
+      "statue3_12": 11,
+      "statue1_08": 7,
+      "statue3_04": 4,
+      "statue1_02": 1
+    },
+    "statue3_04": {
+      "statue3_04": 46,
+      "statue3_11": 2,
+      "statue1_05": 5,
+      "statue1_04": 1,
+      "statue3_10": 2
+    },
+    "statue3_05": {
+      "statue3_05": 95
+    },
+    "statue3_09": {
+      "statue3_09": 68,
+      "statue3_11": 12,
+      "statue1_07": 1,
+      "templebackground": 3,
+      "statue3_04": 2
+    },
+    "statue3_10": {
+      "statue3_10": 11,
+      "statue3_11": 53,
+      "statue3_09": 9
+    },
+    "statue3_11": {
+      "statue3_11": 57
+    },
+    "statue3_12": {
+      "statue3_12": 53,
+      "statue3_11": 2,
+      "statue1_03": 6
+    },
+    "templebackground": {
+      "templebackground": 56
+    }
+  },
+  "clip_majority_accuracy": 0.9444444444444444,
+  "clip_correct": 17,
+  "clip_total": 18,
+  "clips": [
+    {
+      "clip": "statue1_02/statue1_02b",
+      "true": "statue1_02",
+      "majority": "statue1_02",
+      "frames": 66,
+      "correct": true
+    },
+    {
+      "clip": "statue1_03/statue1_03b",
+      "true": "statue1_03",
+      "majority": "statue1_03",
+      "frames": 78,
+      "correct": true
+    },
+    {
+      "clip": "statue1_04/statue1_04b",
+      "true": "statue1_04",
+      "majority": "statue1_04",
+      "frames": 52,
+      "correct": true
+    },
+    {
+      "clip": "statue1_05/statue1_05b",
+      "true": "statue1_05",
+      "majority": "statue1_05",
+      "frames": 50,
+      "correct": true
+    },
+    {
+      "clip": "statue1_06/statue1_06b",
+      "true": "statue1_06",
+      "majority": "statue1_06",
+      "frames": 130,
+      "correct": true
+    },
+    {
+      "clip": "statue1_07/statue1_07b",
+      "true": "statue1_07",
+      "majority": "statue1_07",
+      "frames": 105,
+      "correct": true
+    },
+    {
+      "clip": "statue1_08/statue1_08b",
+      "true": "statue1_08",
+      "majority": "statue1_08",
+      "frames": 29,
+      "correct": true
+    },
+    {
+      "clip": "statue3_01/statue3_01b",
+      "true": "statue3_01",
+      "majority": "statue3_01",
+      "frames": 91,
+      "correct": true
+    },
+    {
+      "clip": "statue3_02/statue3_02b",
+      "true": "statue3_02",
+      "majority": "statue3_02",
+      "frames": 72,
+      "correct": true
+    },
+    {
+      "clip": "statue3_03/statue3_03b",
+      "true": "statue3_03",
+      "majority": "statue3_03",
+      "frames": 71,
+      "correct": true
+    },
+    {
+      "clip": "statue3_04/statue3_04b",
+      "true": "statue3_04",
+      "majority": "statue3_04",
+      "frames": 56,
+      "correct": true
+    },
+    {
+      "clip": "statue3_05/statue3_05b",
+      "true": "statue3_05",
+      "majority": "statue3_05",
+      "frames": 95,
+      "correct": true
+    },
+    {
+      "clip": "statue3_09/statue3_09b",
+      "true": "statue3_09",
+      "majority": "statue3_09",
+      "frames": 86,
+      "correct": true
+    },
+    {
+      "clip": "statue3_10/statue3_10b",
+      "true": "statue3_10",
+      "majority": "statue3_11",
+      "frames": 73,
+      "correct": false
+    },
+    {
+      "clip": "statue3_11/statue3_11b",
+      "true": "statue3_11",
+      "majority": "statue3_11",
+      "frames": 57,
+      "correct": true
+    },
+    {
+      "clip": "statue3_12/statue3_12b",
+      "true": "statue3_12",
+      "majority": "statue3_12",
+      "frames": 61,
+      "correct": true
+    },
+    {
+      "clip": "templebackground/background01b",
+      "true": "templebackground",
+      "majority": "templebackground",
+      "frames": 31,
+      "correct": true
+    },
+    {
+      "clip": "templebackground/backgroundb",
+      "true": "templebackground",
+      "majority": "templebackground",
+      "frames": 25,
+      "correct": true
+    }
+  ]
+}

@@ -1,0 +1,8 @@
+.venv/
+__pycache__/
+*.pyc
+base_dataset.zip
+artifacts/fold_b_view/
+artifacts/clean_fold_b_view/
+artifacts/ensemble/deploy/
+artifacts/ensemble/train_deploy_members.log

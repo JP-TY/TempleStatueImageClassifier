@@ -1,0 +1,50 @@
+{
+  "protocol": "Each ensemble member is trained only on the fold training clip. Softmax probabilities are averaged. Fold A is scored on val; Fold B is scored on train. Fold A and Fold B checkpoints are never mixed.",
+  "baseline_headline": {
+    "fold_a": 0.9895,
+    "fold_b": 0.8160,
+    "fold_average": 0.9028
+  },
+  "flip_tta_on_original_models": {
+    "fold_a": 0.9895,
+    "fold_b": 0.8160,
+    "note": "Horizontal-flip test-time averaging did not change either original fold accuracy."
+  },
+  "current_recipe_three_member": {
+    "members": ["efficientnet_b0 seed 42", "efficientnet_b0 seed 123", "mobilenet_v3_small seed 42"],
+    "fold_a": 0.9750,
+    "fold_b": 0.7058,
+    "fold_average": 0.8404,
+    "note": "The later rotation and resized-crop recipe produced weaker members, especially on Fold B. Averaging them did not recover the 90.28% baseline."
+  },
+  "baseline_recipe_three_member": {
+    "members": ["original EfficientNet-B0 seed 42", "EfficientNet-B0 seed 123", "EfficientNet-B0 seed 7"],
+    "recipe": "resize, random crop, horizontal flip, light color jitter",
+    "fold_a_members": {
+      "original_s42": 0.9895,
+      "s123": 0.9863,
+      "s7": 0.9879
+    },
+    "fold_b_members": {
+      "original_s42": 0.8160,
+      "s123": 0.8268,
+      "s7": 0.8132
+    },
+    "fold_a_ensemble": 0.9919,
+    "fold_a_ensemble_correct": "1231/1241",
+    "fold_b_ensemble": 0.8210,
+    "fold_b_ensemble_correct": "1147/1397",
+    "fold_average": 0.9065,
+    "fold_a_clip_majority": 1.0,
+    "fold_b_clip_majority": 0.9444,
+    "note": "This is the precommitted ensemble. Fold A rose from 98.95% to 99.19%. Fold B rose from 81.60% to 82.10%. The fold average rose from 90.28% to 90.65%. Fold B seed 123 alone scored 82.68%, which is higher than the Fold B ensemble."
+  },
+  "deployment": {
+    "note": "Both-clip members are for later inference only. Their training accuracy is not a clip-swap score.",
+    "checkpoints": [
+      "artifacts/ensemble/deploy/baseline_s42/best.pt",
+      "artifacts/ensemble/deploy/baseline_s123/best.pt",
+      "artifacts/ensemble/deploy/baseline_s7/best.pt"
+    ]
+  }
+}

@@ -1,0 +1,330 @@
+[
+  {
+    "file": "statue1_04_000660.jpg",
+    "true": "statue1_04",
+    "pred": "statue1_02",
+    "conf": 0.3291,
+    "second": "statue1_04",
+    "second_conf": 0.328
+  },
+  {
+    "file": "statue1_05_000430.jpg",
+    "true": "statue1_05",
+    "pred": "templebackground",
+    "conf": 0.8606,
+    "second": "statue1_05",
+    "second_conf": 0.12
+  },
+  {
+    "file": "statue1_05_000490.jpg",
+    "true": "statue1_05",
+    "pred": "templebackground",
+    "conf": 0.8593,
+    "second": "statue1_05",
+    "second_conf": 0.0942
+  },
+  {
+    "file": "statue1_05_000540.jpg",
+    "true": "statue1_05",
+    "pred": "statue1_03",
+    "conf": 0.5254,
+    "second": "statue1_06",
+    "second_conf": 0.3069
+  },
+  {
+    "file": "statue1_06_000340.jpg",
+    "true": "statue1_06",
+    "pred": "statue3_03",
+    "conf": 0.4428,
+    "second": "statue1_06",
+    "second_conf": 0.2768
+  },
+  {
+    "file": "statue1_06_000430.jpg",
+    "true": "statue1_06",
+    "pred": "statue3_12",
+    "conf": 0.3934,
+    "second": "statue1_06",
+    "second_conf": 0.3933
+  },
+  {
+    "file": "statue1_06_000440.jpg",
+    "true": "statue1_06",
+    "pred": "statue3_09",
+    "conf": 0.3358,
+    "second": "statue3_12",
+    "second_conf": 0.2682
+  },
+  {
+    "file": "statue1_07_000770.jpg",
+    "true": "statue1_07",
+    "pred": "statue3_12",
+    "conf": 0.442,
+    "second": "statue1_07",
+    "second_conf": 0.319
+  },
+  {
+    "file": "statue1_07_000780.jpg",
+    "true": "statue1_07",
+    "pred": "statue3_12",
+    "conf": 0.526,
+    "second": "statue1_07",
+    "second_conf": 0.2061
+  },
+  {
+    "file": "statue1_07_000800.jpg",
+    "true": "statue1_07",
+    "pred": "statue3_12",
+    "conf": 0.4244,
+    "second": "statue1_07",
+    "second_conf": 0.3193
+  },
+  {
+    "file": "statue1_07_000810.jpg",
+    "true": "statue1_07",
+    "pred": "statue3_12",
+    "conf": 0.4996,
+    "second": "statue1_07",
+    "second_conf": 0.2765
+  },
+  {
+    "file": "statue1_07_000830.jpg",
+    "true": "statue1_07",
+    "pred": "statue3_12",
+    "conf": 0.4403,
+    "second": "statue1_07",
+    "second_conf": 0.3106
+  },
+  {
+    "file": "statue1_07_000840.jpg",
+    "true": "statue1_07",
+    "pred": "statue3_12",
+    "conf": 0.4272,
+    "second": "statue1_07",
+    "second_conf": 0.2772
+  },
+  {
+    "file": "statue1_08_000510.jpg",
+    "true": "statue1_08",
+    "pred": "statue3_03",
+    "conf": 0.6276,
+    "second": "statue1_08",
+    "second_conf": 0.3616
+  },
+  {
+    "file": "statue3_05_000640.jpg",
+    "true": "statue3_05",
+    "pred": "statue3_02",
+    "conf": 0.785,
+    "second": "statue3_05",
+    "second_conf": 0.2002
+  },
+  {
+    "file": "statue3_05_000660.jpg",
+    "true": "statue3_05",
+    "pred": "statue3_02",
+    "conf": 0.7345,
+    "second": "statue3_05",
+    "second_conf": 0.2214
+  },
+  {
+    "file": "statue3_09_000800.jpg",
+    "true": "statue3_09",
+    "pred": "statue1_07",
+    "conf": 0.5835,
+    "second": "statue3_09",
+    "second_conf": 0.3161
+  },
+  {
+    "file": "statue3_11_000300.jpg",
+    "true": "statue3_11",
+    "pred": "statue3_09",
+    "conf": 0.6993,
+    "second": "statue3_11",
+    "second_conf": 0.1867
+  },
+  {
+    "file": "statue3_11_000320.jpg",
+    "true": "statue3_11",
+    "pred": "statue3_09",
+    "conf": 0.4892,
+    "second": "statue3_10",
+    "second_conf": 0.3726
+  },
+  {
+    "file": "statue3_11_000340.jpg",
+    "true": "statue3_11",
+    "pred": "statue3_09",
+    "conf": 0.8383,
+    "second": "statue3_10",
+    "second_conf": 0.1561
+  },
+  {
+    "file": "statue3_11_000360.jpg",
+    "true": "statue3_11",
+    "pred": "statue3_10",
+    "conf": 0.966,
+    "second": "statue3_09",
+    "second_conf": 0.0211
+  },
+  {
+    "file": "statue3_11_000620.jpg",
+    "true": "statue3_11",
+    "pred": "statue3_10",
+    "conf": 0.901,
+    "second": "statue3_11",
+    "second_conf": 0.0439
+  },
+  {
+    "file": "statue3_11_000640.jpg",
+    "true": "statue3_11",
+    "pred": "statue3_10",
+    "conf": 0.8974,
+    "second": "statue3_11",
+    "second_conf": 0.0728
+  },
+  {
+    "file": "statue3_11_001000.jpg",
+    "true": "statue3_11",
+    "pred": "statue3_10",
+    "conf": 0.8214,
+    "second": "statue3_11",
+    "second_conf": 0.0827
+  },
+  {
+    "file": "statue3_11_001020.jpg",
+    "true": "statue3_11",
+    "pred": "statue3_10",
+    "conf": 0.897,
+    "second": "statue3_09",
+    "second_conf": 0.0723
+  },
+  {
+    "file": "statue3_11_001040.jpg",
+    "true": "statue3_11",
+    "pred": "statue3_10",
+    "conf": 0.9009,
+    "second": "statue3_09",
+    "second_conf": 0.0805
+  },
+  {
+    "file": "statue3_11_001140.jpg",
+    "true": "statue3_11",
+    "pred": "statue3_10",
+    "conf": 0.8497,
+    "second": "statue3_09",
+    "second_conf": 0.0649
+  },
+  {
+    "file": "statue3_11_001160.jpg",
+    "true": "statue3_11",
+    "pred": "statue3_10",
+    "conf": 0.694,
+    "second": "statue3_11",
+    "second_conf": 0.1739
+  },
+  {
+    "file": "statue3_11_001320.jpg",
+    "true": "statue3_11",
+    "pred": "statue1_03",
+    "conf": 0.6145,
+    "second": "statue1_06",
+    "second_conf": 0.2916
+  },
+  {
+    "file": "statue3_11_001940.jpg",
+    "true": "statue3_11",
+    "pred": "statue3_10",
+    "conf": 0.742,
+    "second": "statue3_09",
+    "second_conf": 0.1464
+  },
+  {
+    "file": "statue3_11_002120.jpg",
+    "true": "statue3_11",
+    "pred": "statue3_10",
+    "conf": 0.9195,
+    "second": "statue3_11",
+    "second_conf": 0.0331
+  },
+  {
+    "file": "statue3_11_002140.jpg",
+    "true": "statue3_11",
+    "pred": "statue3_10",
+    "conf": 0.7015,
+    "second": "statue3_11",
+    "second_conf": 0.0852
+  },
+  {
+    "file": "statue3_11_002160.jpg",
+    "true": "statue3_11",
+    "pred": "statue3_10",
+    "conf": 0.5601,
+    "second": "statue3_11",
+    "second_conf": 0.185
+  },
+  {
+    "file": "statue3_12_000580.jpg",
+    "true": "statue3_12",
+    "pred": "statue1_07",
+    "conf": 0.6135,
+    "second": "statue3_12",
+    "second_conf": 0.3641
+  },
+  {
+    "file": "statue3_12_000600.jpg",
+    "true": "statue3_12",
+    "pred": "statue1_07",
+    "conf": 0.605,
+    "second": "statue3_12",
+    "second_conf": 0.3832
+  },
+  {
+    "file": "statue3_12_000630.jpg",
+    "true": "statue3_12",
+    "pred": "statue1_07",
+    "conf": 0.4951,
+    "second": "statue3_12",
+    "second_conf": 0.4768
+  },
+  {
+    "file": "statue3_12_000650.jpg",
+    "true": "statue3_12",
+    "pred": "statue1_07",
+    "conf": 0.6426,
+    "second": "statue3_12",
+    "second_conf": 0.2922
+  },
+  {
+    "file": "statue3_12_000660.jpg",
+    "true": "statue3_12",
+    "pred": "statue1_07",
+    "conf": 0.8695,
+    "second": "statue3_12",
+    "second_conf": 0.0634
+  },
+  {
+    "file": "statue3_12_000670.jpg",
+    "true": "statue3_12",
+    "pred": "statue1_07",
+    "conf": 0.4753,
+    "second": "statue3_12",
+    "second_conf": 0.3302
+  },
+  {
+    "file": "statue3_12_000680.jpg",
+    "true": "statue3_12",
+    "pred": "statue1_07",
+    "conf": 0.5336,
+    "second": "statue3_12",
+    "second_conf": 0.3014
+  },
+  {
+    "file": "statue3_12_000690.jpg",
+    "true": "statue3_12",
+    "pred": "statue1_06",
+    "conf": 0.7235,
+    "second": "statue1_07",
+    "second_conf": 0.2053
+  }
+]

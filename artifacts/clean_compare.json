@@ -1,0 +1,36 @@
+{
+  "orig_fold_a_on_clean_val": {
+    "accuracy": 0.9915325994919559,
+    "correct": 1171,
+    "total": 1181,
+    "clip_majority": 1.0,
+    "clip_correct": 18,
+    "clip_total": 18
+  },
+  "orig_fold_b_on_clean_train": {
+    "accuracy": 0.8729641693811075,
+    "correct": 1072,
+    "total": 1228,
+    "clip_majority": 0.9444444444444444,
+    "clip_correct": 17,
+    "clip_total": 18
+  },
+  "clean_fold_a": {
+    "accuracy": 0.9652836579170194,
+    "correct": 1140,
+    "total": 1181,
+    "clip_majority": 1.0,
+    "clip_correct": 18,
+    "clip_total": 18,
+    "mistakes": 41
+  },
+  "clean_fold_b": {
+    "accuracy": 0.7630293159609121,
+    "correct": 937,
+    "total": 1228,
+    "clip_majority": 0.9444444444444444,
+    "clip_correct": 17,
+    "clip_total": 18,
+    "mistakes": 291
+  }
+}

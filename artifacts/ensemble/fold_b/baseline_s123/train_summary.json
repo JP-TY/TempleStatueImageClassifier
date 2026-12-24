@@ -1,0 +1,492 @@
+{
+  "model": "efficientnet_b0",
+  "recipe": "baseline",
+  "image_size": 224,
+  "batch_size": 16,
+  "device": "cuda",
+  "gpu": "NVIDIA GeForce RTX 3050 Ti Laptop GPU",
+  "best_checkpoint": "/home/jpty/Downloads/ChulaModel/artifacts/ensemble/fold_b/baseline_s123/best.pt",
+  "best_stage": "finetune",
+  "best_epoch": 10,
+  "history": [
+    {
+      "stage": "head",
+      "epoch": 1,
+      "train_loss": 1.8254381245321847,
+      "train_acc": 0.6809024979854955,
+      "val_acc": 0.6564065855404438,
+      "clip_majority_acc": 0.9444444444444444
+    },
+    {
+      "stage": "head",
+      "epoch": 2,
+      "train_loss": 0.7570662655050384,
+      "train_acc": 0.9403706688154714,
+      "val_acc": 0.6950608446671439,
+      "clip_majority_acc": 0.9444444444444444
+    },
+    {
+      "stage": "head",
+      "epoch": 3,
+      "train_loss": 0.44590860199390353,
+      "train_acc": 0.9661563255439162,
+      "val_acc": 0.7065139584824625,
+      "clip_majority_acc": 0.9444444444444444
+    },
+    {
+      "stage": "head",
+      "epoch": 4,
+      "train_loss": 0.326829284141373,
+      "train_acc": 0.9750201450443191,
+      "val_acc": 0.7086614173228346,
+      "clip_majority_acc": 0.9444444444444444
+    },
+    {
+      "stage": "head",
+      "epoch": 5,
+      "train_loss": 0.23055823496711725,
+      "train_acc": 0.983883964544722,
+      "val_acc": 0.7193987115246958,
+      "clip_majority_acc": 0.9444444444444444
+    },
+    {
+      "stage": "head",
+      "epoch": 6,
+      "train_loss": 0.20053276957570307,
+      "train_acc": 0.9863013698630136,
+      "val_acc": 0.7344309234073013,
+      "clip_majority_acc": 0.9444444444444444
+    },
+    {
+      "stage": "head",
+      "epoch": 7,
+      "train_loss": 0.17982598243462858,
+      "train_acc": 0.9863013698630136,
+      "val_acc": 0.7315676449534717,
+      "clip_majority_acc": 0.9444444444444444
+    },
+    {
+      "stage": "head",
+      "epoch": 8,
+      "train_loss": 0.15106817076131282,
+      "train_acc": 0.9854955680902499,
+      "val_acc": 0.7115246957766643,
+      "clip_majority_acc": 0.8888888888888888
+    },
+    {
+      "stage": "finetune",
+      "epoch": 1,
+      "train_loss": 0.08865248928211275,
+      "train_acc": 0.9895245769540693,
+      "val_acc": 0.7752326413743736,
+      "clip_majority_acc": 0.9444444444444444
+    },
+    {
+      "stage": "finetune",
+      "epoch": 2,
+      "train_loss": 0.028679508285103163,
+      "train_acc": 0.9983883964544722,
+      "val_acc": 0.7802433786685755,
+      "clip_majority_acc": 0.9444444444444444
+    },
+    {
+      "stage": "finetune",
+      "epoch": 3,
+      "train_loss": 0.023674013285232012,
+      "train_acc": 0.9959709911361805,
+      "val_acc": 0.7795275590551181,
+      "clip_majority_acc": 1.0
+    },
+    {
+      "stage": "finetune",
+      "epoch": 4,
+      "train_loss": 0.012851306015894261,
+      "train_acc": 0.9991941982272361,
+      "val_acc": 0.7967072297780959,
+      "clip_majority_acc": 0.9444444444444444
+    },
+    {
+      "stage": "finetune",
+      "epoch": 5,
+      "train_loss": 0.012012116514194357,
+      "train_acc": 0.9983883964544722,
+      "val_acc": 0.7959914101646385,
+      "clip_majority_acc": 0.9444444444444444
+    },
+    {
+      "stage": "finetune",
+      "epoch": 6,
+      "train_loss": 0.009545845059883585,
+      "train_acc": 0.9975825946817083,
+      "val_acc": 0.8052970651395849,
+      "clip_majority_acc": 0.9444444444444444
+    },
+    {
+      "stage": "finetune",
+      "epoch": 7,
+      "train_loss": 0.007316901430331537,
+      "train_acc": 1.0,
+      "val_acc": 0.8253400143163923,
+      "clip_majority_acc": 1.0
+    },
+    {
+      "stage": "finetune",
+      "epoch": 8,
+      "train_loss": 0.006350228527867019,
+      "train_acc": 1.0,
+      "val_acc": 0.8153185397279885,
+      "clip_majority_acc": 0.9444444444444444
+    },
+    {
+      "stage": "finetune",
+      "epoch": 9,
+      "train_loss": 0.006657335596342213,
+      "train_acc": 0.9975825946817083,
+      "val_acc": 0.8210450966356478,
+      "clip_majority_acc": 0.9444444444444444
+    },
+    {
+      "stage": "finetune",
+      "epoch": 10,
+      "train_loss": 0.00408866070886349,
+      "train_acc": 1.0,
+      "val_acc": 0.8267716535433071,
+      "clip_majority_acc": 0.9444444444444444
+    },
+    {
+      "stage": "finetune",
+      "epoch": 11,
+      "train_loss": 0.00616100904442472,
+      "train_acc": 0.9983883964544722,
+      "val_acc": 0.8246241947029349,
+      "clip_majority_acc": 0.9444444444444444
+    },
+    {
+      "stage": "finetune",
+      "epoch": 12,
+      "train_loss": 0.003586897363763912,
+      "train_acc": 1.0,
+      "val_acc": 0.8253400143163923,
+      "clip_majority_acc": 0.9444444444444444
+    }
+  ],
+  "val": {
+    "overall_accuracy": 0.8267716535433071,
+    "correct": 1155,
+    "total": 1397,
+    "per_class": {
+      "statue1_02": {
+        "correct": 43,
+        "total": 66,
+        "accuracy": 0.6515151515151515
+      },
+      "statue1_03": {
+        "correct": 78,
+        "total": 78,
+        "accuracy": 1.0
+      },
+      "statue1_04": {
+        "correct": 52,
+        "total": 52,
+        "accuracy": 1.0
+      },
+      "statue1_05": {
+        "correct": 53,
+        "total": 67,
+        "accuracy": 0.7910447761194029
+      },
+      "statue1_06": {
+        "correct": 118,
+        "total": 130,
+        "accuracy": 0.9076923076923077
+      },
+      "statue1_07": {
+        "correct": 99,
+        "total": 105,
+        "accuracy": 0.9428571428571428
+      },
+      "statue1_08": {
+        "correct": 37,
+        "total": 41,
+        "accuracy": 0.9024390243902439
+      },
+      "statue3_01": {
+        "correct": 67,
+        "total": 91,
+        "accuracy": 0.7362637362637363
+      },
+      "statue3_02": {
+        "correct": 55,
+        "total": 98,
+        "accuracy": 0.5612244897959183
+      },
+      "statue3_03": {
+        "correct": 63,
+        "total": 104,
+        "accuracy": 0.6057692307692307
+      },
+      "statue3_04": {
+        "correct": 51,
+        "total": 59,
+        "accuracy": 0.864406779661017
+      },
+      "statue3_05": {
+        "correct": 95,
+        "total": 95,
+        "accuracy": 1.0
+      },
+      "statue3_09": {
+        "correct": 81,
+        "total": 89,
+        "accuracy": 0.9101123595505618
+      },
+      "statue3_10": {
+        "correct": 26,
+        "total": 73,
+        "accuracy": 0.3561643835616438
+      },
+      "statue3_11": {
+        "correct": 57,
+        "total": 57,
+        "accuracy": 1.0
+      },
+      "statue3_12": {
+        "correct": 67,
+        "total": 79,
+        "accuracy": 0.8481012658227848
+      },
+      "templebackground": {
+        "correct": 113,
+        "total": 113,
+        "accuracy": 1.0
+      }
+    },
+    "confusion": {
+      "statue1_02": {
+        "statue1_02": 43,
+        "statue3_05": 5,
+        "statue1_04": 3,
+        "statue3_09": 2,
+        "statue1_07": 1,
+        "statue3_10": 1,
+        "templebackground": 11
+      },
+      "statue1_03": {
+        "statue1_03": 78
+      },
+      "statue1_04": {
+        "statue1_04": 52
+      },
+      "statue1_05": {
+        "statue3_11": 4,
+        "statue3_03": 5,
+        "statue1_05": 53,
+        "statue1_08": 1,
+        "statue1_02": 1,
+        "statue1_03": 3
+      },
+      "statue1_06": {
+        "statue1_06": 118,
+        "statue3_11": 12
+      },
+      "statue1_07": {
+        "statue1_07": 99,
+        "statue3_11": 6
+      },
+      "statue1_08": {
+        "statue1_08": 37,
+        "templebackground": 2,
+        "statue1_03": 1,
+        "statue3_03": 1
+      },
+      "statue3_01": {
+        "statue1_03": 10,
+        "statue3_01": 67,
+        "statue3_05": 12,
+        "statue3_09": 2
+      },
+      "statue3_02": {
+        "statue3_02": 55,
+        "statue3_05": 33,
+        "statue1_06": 2,
+        "templebackground": 1,
+        "statue1_03": 2,
+        "statue3_09": 2,
+        "statue3_01": 3
+      },
+      "statue3_03": {
+        "statue1_08": 5,
+        "statue3_03": 63,
+        "statue3_12": 8,
+        "statue3_04": 4,
+        "statue3_11": 9,
+        "statue3_09": 2,
+        "statue1_03": 12,
+        "templebackground": 1
+      },
+      "statue3_04": {
+        "statue3_04": 51,
+        "statue3_11": 1,
+        "statue1_06": 4,
+        "statue3_10": 1,
+        "templebackground": 2
+      },
+      "statue3_05": {
+        "statue3_05": 95
+      },
+      "statue3_09": {
+        "statue3_09": 81,
+        "statue3_10": 1,
+        "statue3_11": 7
+      },
+      "statue3_10": {
+        "statue3_10": 26,
+        "statue3_09": 9,
+        "statue3_11": 38
+      },
+      "statue3_11": {
+        "statue3_11": 57
+      },
+      "statue3_12": {
+        "statue3_12": 67,
+        "statue1_03": 12
+      },
+      "templebackground": {
+        "templebackground": 113
+      }
+    },
+    "clip_majority_accuracy": 0.9444444444444444,
+    "clip_correct": 17,
+    "clip_total": 18,
+    "clips": [
+      {
+        "clip": "statue1_02/statue1_02b",
+        "true": "statue1_02",
+        "majority": "statue1_02",
+        "frames": 66,
+        "correct": true
+      },
+      {
+        "clip": "statue1_03/statue1_03b",
+        "true": "statue1_03",
+        "majority": "statue1_03",
+        "frames": 78,
+        "correct": true
+      },
+      {
+        "clip": "statue1_04/statue1_04b",
+        "true": "statue1_04",
+        "majority": "statue1_04",
+        "frames": 52,
+        "correct": true
+      },
+      {
+        "clip": "statue1_05/statue1_05b",
+        "true": "statue1_05",
+        "majority": "statue1_05",
+        "frames": 67,
+        "correct": true
+      },
+      {
+        "clip": "statue1_06/statue1_06b",
+        "true": "statue1_06",
+        "majority": "statue1_06",
+        "frames": 130,
+        "correct": true
+      },
+      {
+        "clip": "statue1_07/statue1_07b",
+        "true": "statue1_07",
+        "majority": "statue1_07",
+        "frames": 105,
+        "correct": true
+      },
+      {
+        "clip": "statue1_08/statue1_08b",
+        "true": "statue1_08",
+        "majority": "statue1_08",
+        "frames": 41,
+        "correct": true
+      },
+      {
+        "clip": "statue3_01/statue3_01b",
+        "true": "statue3_01",
+        "majority": "statue3_01",
+        "frames": 91,
+        "correct": true
+      },
+      {
+        "clip": "statue3_02/statue3_02b",
+        "true": "statue3_02",
+        "majority": "statue3_02",
+        "frames": 98,
+        "correct": true
+      },
+      {
+        "clip": "statue3_03/statue3_03b",
+        "true": "statue3_03",
+        "majority": "statue3_03",
+        "frames": 104,
+        "correct": true
+      },
+      {
+        "clip": "statue3_04/statue3_04b",
+        "true": "statue3_04",
+        "majority": "statue3_04",
+        "frames": 59,
+        "correct": true
+      },
+      {
+        "clip": "statue3_05/statue3_05b",
+        "true": "statue3_05",
+        "majority": "statue3_05",
+        "frames": 95,
+        "correct": true
+      },
+      {
+        "clip": "statue3_09/statue3_09b",
+        "true": "statue3_09",
+        "majority": "statue3_09",
+        "frames": 89,
+        "correct": true
+      },
+      {
+        "clip": "statue3_10/statue3_10b",
+        "true": "statue3_10",
+        "majority": "statue3_11",
+        "frames": 73,
+        "correct": false
+      },
+      {
+        "clip": "statue3_11/statue3_11b",
+        "true": "statue3_11",
+        "majority": "statue3_11",
+        "frames": 57,
+        "correct": true
+      },
+      {
+        "clip": "statue3_12/statue3_12b",
+        "true": "statue3_12",
+        "majority": "statue3_12",
+        "frames": 79,
+        "correct": true
+      },
+      {
+        "clip": "templebackground/background01b",
+        "true": "templebackground",
+        "majority": "templebackground",
+        "frames": 48,
+        "correct": true
+      },
+      {
+        "clip": "templebackground/backgroundb",
+        "true": "templebackground",
+        "majority": "templebackground",
+        "frames": 65,
+        "correct": true
+      }
+    ]
+  },
+  "train_all": false,
+  "note": "Clip-swap evaluation checkpoint."
+}

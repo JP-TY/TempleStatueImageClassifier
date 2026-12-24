@@ -1,0 +1,717 @@
+{
+  "src": "/home/jpty/Downloads/ChulaModel/base_dataset",
+  "dst": "/home/jpty/Downloads/ChulaModel/base_dataset_clean",
+  "kept": 2409,
+  "dropped": 229,
+  "cropped": 53,
+  "dropped_files": [
+    "train/statue1_05/statue1_05b_000000.jpg",
+    "train/statue1_05/statue1_05b_000010.jpg",
+    "train/statue1_05/statue1_05b_000020.jpg",
+    "train/statue1_05/statue1_05b_000030.jpg",
+    "train/statue1_05/statue1_05b_000040.jpg",
+    "train/statue1_05/statue1_05b_000050.jpg",
+    "train/statue1_05/statue1_05b_000060.jpg",
+    "train/statue1_05/statue1_05b_000070.jpg",
+    "train/statue1_05/statue1_05b_000080.jpg",
+    "train/statue1_05/statue1_05b_000090.jpg",
+    "train/statue1_05/statue1_05b_000100.jpg",
+    "train/statue1_05/statue1_05b_000110.jpg",
+    "train/statue1_05/statue1_05b_000120.jpg",
+    "train/statue1_05/statue1_05b_000130.jpg",
+    "train/statue1_05/statue1_05b_000590.jpg",
+    "train/statue1_05/statue1_05b_000600.jpg",
+    "train/statue1_05/statue1_05b_000620.jpg",
+    "train/statue1_08/statue1_08b_000240.jpg",
+    "train/statue1_08/statue1_08b_000250.jpg",
+    "train/statue1_08/statue1_08b_000260.jpg",
+    "train/statue1_08/statue1_08b_000270.jpg",
+    "train/statue1_08/statue1_08b_000280.jpg",
+    "train/statue1_08/statue1_08b_000290.jpg",
+    "train/statue1_08/statue1_08b_000300.jpg",
+    "train/statue1_08/statue1_08b_000310.jpg",
+    "train/statue1_08/statue1_08b_000320.jpg",
+    "train/statue1_08/statue1_08b_000330.jpg",
+    "train/statue1_08/statue1_08b_000340.jpg",
+    "train/statue1_08/statue1_08b_000350.jpg",
+    "train/statue3_02/statue3_02b_000160.jpg",
+    "train/statue3_02/statue3_02b_000170.jpg",
+    "train/statue3_02/statue3_02b_000180.jpg",
+    "train/statue3_02/statue3_02b_000190.jpg",
+    "train/statue3_02/statue3_02b_000200.jpg",
+    "train/statue3_02/statue3_02b_000210.jpg",
+    "train/statue3_02/statue3_02b_000220.jpg",
+    "train/statue3_02/statue3_02b_000230.jpg",
+    "train/statue3_02/statue3_02b_000240.jpg",
+    "train/statue3_02/statue3_02b_000250.jpg",
+    "train/statue3_02/statue3_02b_000260.jpg",
+    "train/statue3_02/statue3_02b_000270.jpg",
+    "train/statue3_02/statue3_02b_000280.jpg",
+    "train/statue3_02/statue3_02b_000290.jpg",
+    "train/statue3_02/statue3_02b_000300.jpg",
+    "train/statue3_02/statue3_02b_000310.jpg",
+    "train/statue3_02/statue3_02b_000320.jpg",
+    "train/statue3_02/statue3_02b_000330.jpg",
+    "train/statue3_02/statue3_02b_000790.jpg",
+    "train/statue3_02/statue3_02b_000800.jpg",
+    "train/statue3_02/statue3_02b_000810.jpg",
+    "train/statue3_02/statue3_02b_000820.jpg",
+    "train/statue3_02/statue3_02b_000830.jpg",
+    "train/statue3_02/statue3_02b_000840.jpg",
+    "train/statue3_02/statue3_02b_000850.jpg",
+    "train/statue3_02/statue3_02b_001190.jpg",
+    "train/statue3_03/statue3_03b_000220.jpg",
+    "train/statue3_03/statue3_03b_000230.jpg",
+    "train/statue3_03/statue3_03b_000240.jpg",
+    "train/statue3_03/statue3_03b_000250.jpg",
+    "train/statue3_03/statue3_03b_000260.jpg",
+    "train/statue3_03/statue3_03b_000270.jpg",
+    "train/statue3_03/statue3_03b_000280.jpg",
+    "train/statue3_03/statue3_03b_000290.jpg",
+    "train/statue3_03/statue3_03b_000300.jpg",
+    "train/statue3_03/statue3_03b_000310.jpg",
+    "train/statue3_03/statue3_03b_000320.jpg",
+    "train/statue3_03/statue3_03b_000330.jpg",
+    "train/statue3_03/statue3_03b_000340.jpg",
+    "train/statue3_03/statue3_03b_000350.jpg",
+    "train/statue3_03/statue3_03b_000360.jpg",
+    "train/statue3_03/statue3_03b_000370.jpg",
+    "train/statue3_03/statue3_03b_000380.jpg",
+    "train/statue3_03/statue3_03b_000390.jpg",
+    "train/statue3_03/statue3_03b_000400.jpg",
+    "train/statue3_03/statue3_03b_000430.jpg",
+    "train/statue3_03/statue3_03b_000440.jpg",
+    "train/statue3_03/statue3_03b_000450.jpg",
+    "train/statue3_03/statue3_03b_000460.jpg",
+    "train/statue3_03/statue3_03b_000470.jpg",
+    "train/statue3_03/statue3_03b_000720.jpg",
+    "train/statue3_03/statue3_03b_000730.jpg",
+    "train/statue3_03/statue3_03b_000740.jpg",
+    "train/statue3_03/statue3_03b_001100.jpg",
+    "train/statue3_03/statue3_03b_001110.jpg",
+    "train/statue3_03/statue3_03b_001150.jpg",
+    "train/statue3_03/statue3_03b_001160.jpg",
+    "train/statue3_03/statue3_03b_001270.jpg",
+    "train/statue3_03/statue3_03b_001290.jpg",
+    "train/statue3_04/statue3_04b_000350.jpg",
+    "train/statue3_04/statue3_04b_000360.jpg",
+    "train/statue3_04/statue3_04b_000370.jpg",
+    "train/statue3_09/statue3_09b_000490.jpg",
+    "train/statue3_09/statue3_09b_000530.jpg",
+    "train/statue3_09/statue3_09b_000540.jpg",
+    "train/statue3_12/statue3_12b_000580.jpg",
+    "train/statue3_12/statue3_12b_000590.jpg",
+    "train/statue3_12/statue3_12b_000600.jpg",
+    "train/statue3_12/statue3_12b_000610.jpg",
+    "train/statue3_12/statue3_12b_000620.jpg",
+    "train/statue3_12/statue3_12b_000630.jpg",
+    "train/statue3_12/statue3_12b_000650.jpg",
+    "train/statue3_12/statue3_12b_000670.jpg",
+    "train/statue3_12/statue3_12b_000680.jpg",
+    "train/statue3_12/statue3_12b_000690.jpg",
+    "train/statue3_12/statue3_12b_000700.jpg",
+    "train/statue3_12/statue3_12b_000710.jpg",
+    "train/statue3_12/statue3_12b_000910.jpg",
+    "train/statue3_12/statue3_12b_000930.jpg",
+    "train/statue3_12/statue3_12b_000940.jpg",
+    "train/statue3_12/statue3_12b_000950.jpg",
+    "train/statue3_12/statue3_12b_000960.jpg",
+    "train/statue3_12/statue3_12b_000980.jpg",
+    "train/templebackground/background01b_000060.jpg",
+    "train/templebackground/background01b_000070.jpg",
+    "train/templebackground/background01b_000110.jpg",
+    "train/templebackground/background01b_000230.jpg",
+    "train/templebackground/background01b_000240.jpg",
+    "train/templebackground/background01b_000290.jpg",
+    "train/templebackground/background01b_000490.jpg",
+    "train/templebackground/background01b_000500.jpg",
+    "train/templebackground/background01b_000510.jpg",
+    "train/templebackground/background01b_000540.jpg",
+    "train/templebackground/background01b_000550.jpg",
+    "train/templebackground/background01b_000560.jpg",
+    "train/templebackground/background01b_000590.jpg",
+    "train/templebackground/background01b_000600.jpg",
+    "train/templebackground/background01b_000610.jpg",
+    "train/templebackground/background01b_000620.jpg",
+    "train/templebackground/background01b_000630.jpg",
+    "train/templebackground/backgroundb_000020.jpg",
+    "train/templebackground/backgroundb_000030.jpg",
+    "train/templebackground/backgroundb_000070.jpg",
+    "train/templebackground/backgroundb_000080.jpg",
+    "train/templebackground/backgroundb_000090.jpg",
+    "train/templebackground/backgroundb_000130.jpg",
+    "train/templebackground/backgroundb_000140.jpg",
+    "train/templebackground/backgroundb_000150.jpg",
+    "train/templebackground/backgroundb_000190.jpg",
+    "train/templebackground/backgroundb_000200.jpg",
+    "train/templebackground/backgroundb_000240.jpg",
+    "train/templebackground/backgroundb_000250.jpg",
+    "train/templebackground/backgroundb_000260.jpg",
+    "train/templebackground/backgroundb_000270.jpg",
+    "train/templebackground/backgroundb_000280.jpg",
+    "train/templebackground/backgroundb_000290.jpg",
+    "train/templebackground/backgroundb_000330.jpg",
+    "train/templebackground/backgroundb_000340.jpg",
+    "train/templebackground/backgroundb_000350.jpg",
+    "train/templebackground/backgroundb_000380.jpg",
+    "train/templebackground/backgroundb_000400.jpg",
+    "train/templebackground/backgroundb_000460.jpg",
+    "train/templebackground/backgroundb_000520.jpg",
+    "train/templebackground/backgroundb_000530.jpg",
+    "train/templebackground/backgroundb_000540.jpg",
+    "train/templebackground/backgroundb_000660.jpg",
+    "train/templebackground/backgroundb_000670.jpg",
+    "train/templebackground/backgroundb_000680.jpg",
+    "train/templebackground/backgroundb_000690.jpg",
+    "train/templebackground/backgroundb_000700.jpg",
+    "train/templebackground/backgroundb_000710.jpg",
+    "train/templebackground/backgroundb_000720.jpg",
+    "train/templebackground/backgroundb_000730.jpg",
+    "train/templebackground/backgroundb_000770.jpg",
+    "train/templebackground/backgroundb_000780.jpg",
+    "train/templebackground/backgroundb_000790.jpg",
+    "train/templebackground/backgroundb_000820.jpg",
+    "train/templebackground/backgroundb_000860.jpg",
+    "train/templebackground/backgroundb_000870.jpg",
+    "train/templebackground/backgroundb_000880.jpg",
+    "val/statue1_05/statue1_05_000320.jpg",
+    "val/statue1_05/statue1_05_000340.jpg",
+    "val/statue1_05/statue1_05_000350.jpg",
+    "val/statue3_03/statue3_03_000440.jpg",
+    "val/statue3_03/statue3_03_000450.jpg",
+    "val/statue3_03/statue3_03_000460.jpg",
+    "val/statue3_03/statue3_03_000470.jpg",
+    "val/statue3_11/statue3_11_001340.jpg",
+    "val/statue3_11/statue3_11_001360.jpg",
+    "val/templebackground/background01_000020.jpg",
+    "val/templebackground/background01_000030.jpg",
+    "val/templebackground/background01_000090.jpg",
+    "val/templebackground/background01_000100.jpg",
+    "val/templebackground/background01_000110.jpg",
+    "val/templebackground/background01_000300.jpg",
+    "val/templebackground/background01_000310.jpg",
+    "val/templebackground/background01_000320.jpg",
+    "val/templebackground/background01_000330.jpg",
+    "val/templebackground/background01_000340.jpg",
+    "val/templebackground/background01_000350.jpg",
+    "val/templebackground/background01_000360.jpg",
+    "val/templebackground/background01_000370.jpg",
+    "val/templebackground/background01_000380.jpg",
+    "val/templebackground/background01_000430.jpg",
+    "val/templebackground/background01_000450.jpg",
+    "val/templebackground/background01_000460.jpg",
+    "val/templebackground/background01_000470.jpg",
+    "val/templebackground/background01_000480.jpg",
+    "val/templebackground/background01_000490.jpg",
+    "val/templebackground/background01_000500.jpg",
+    "val/templebackground/background01_000570.jpg",
+    "val/templebackground/background01_000580.jpg",
+    "val/templebackground/background01_000590.jpg",
+    "val/templebackground/background01_000600.jpg",
+    "val/templebackground/background01_000620.jpg",
+    "val/templebackground/background01_000630.jpg",
+    "val/templebackground/background01_000640.jpg",
+    "val/templebackground/background01_000650.jpg",
+    "val/templebackground/background01_000660.jpg",
+    "val/templebackground/background01_000810.jpg",
+    "val/templebackground/background01_000820.jpg",
+    "val/templebackground/background_000050.jpg",
+    "val/templebackground/background_000060.jpg",
+    "val/templebackground/background_000070.jpg",
+    "val/templebackground/background_000080.jpg",
+    "val/templebackground/background_000210.jpg",
+    "val/templebackground/background_000220.jpg",
+    "val/templebackground/background_000420.jpg",
+    "val/templebackground/background_000430.jpg",
+    "val/templebackground/background_000470.jpg",
+    "val/templebackground/background_000550.jpg",
+    "val/templebackground/background_000590.jpg",
+    "val/templebackground/background_000600.jpg",
+    "val/templebackground/background_000640.jpg",
+    "val/templebackground/background_000650.jpg",
+    "val/templebackground/background_000660.jpg",
+    "val/templebackground/background_000670.jpg",
+    "val/templebackground/background_000740.jpg",
+    "val/templebackground/background_000750.jpg",
+    "val/templebackground/background_000760.jpg"
+  ],
+  "cropped_files": [
+    {
+      "file": "train/statue1_02/statue1_02b_000770.jpg",
+      "box": [
+        0.4,
+        0.0,
+        1.0,
+        0.82
+      ]
+    },
+    {
+      "file": "train/statue1_02/statue1_02b_000780.jpg",
+      "box": [
+        0.4,
+        0.0,
+        1.0,
+        0.82
+      ]
+    },
+    {
+      "file": "train/statue1_02/statue1_02b_000790.jpg",
+      "box": [
+        0.4,
+        0.0,
+        1.0,
+        0.82
+      ]
+    },
+    {
+      "file": "train/statue1_02/statue1_02b_000800.jpg",
+      "box": [
+        0.4,
+        0.0,
+        1.0,
+        0.82
+      ]
+    },
+    {
+      "file": "train/statue1_02/statue1_02b_000810.jpg",
+      "box": [
+        0.4,
+        0.0,
+        1.0,
+        0.82
+      ]
+    },
+    {
+      "file": "train/statue1_02/statue1_02b_000820.jpg",
+      "box": [
+        0.4,
+        0.0,
+        1.0,
+        0.82
+      ]
+    },
+    {
+      "file": "train/statue1_02/statue1_02b_000830.jpg",
+      "box": [
+        0.4,
+        0.0,
+        1.0,
+        0.82
+      ]
+    },
+    {
+      "file": "train/statue1_02/statue1_02b_000840.jpg",
+      "box": [
+        0.4,
+        0.0,
+        1.0,
+        0.82
+      ]
+    },
+    {
+      "file": "train/statue1_02/statue1_02b_000850.jpg",
+      "box": [
+        0.4,
+        0.0,
+        1.0,
+        0.82
+      ]
+    },
+    {
+      "file": "train/statue1_02/statue1_02b_000860.jpg",
+      "box": [
+        0.4,
+        0.0,
+        1.0,
+        0.82
+      ]
+    },
+    {
+      "file": "train/statue1_02/statue1_02b_000870.jpg",
+      "box": [
+        0.4,
+        0.0,
+        1.0,
+        0.82
+      ]
+    },
+    {
+      "file": "train/statue3_02/statue3_02b_000400.jpg",
+      "box": [
+        0.0,
+        0.0,
+        0.78,
+        1.0
+      ]
+    },
+    {
+      "file": "train/statue3_02/statue3_02b_000410.jpg",
+      "box": [
+        0.0,
+        0.0,
+        0.78,
+        1.0
+      ]
+    },
+    {
+      "file": "train/statue3_02/statue3_02b_000420.jpg",
+      "box": [
+        0.0,
+        0.0,
+        0.78,
+        1.0
+      ]
+    },
+    {
+      "file": "train/statue3_02/statue3_02b_000430.jpg",
+      "box": [
+        0.0,
+        0.0,
+        0.78,
+        1.0
+      ]
+    },
+    {
+      "file": "train/statue3_02/statue3_02b_000440.jpg",
+      "box": [
+        0.0,
+        0.0,
+        0.78,
+        1.0
+      ]
+    },
+    {
+      "file": "train/statue3_02/statue3_02b_000450.jpg",
+      "box": [
+        0.0,
+        0.0,
+        0.78,
+        1.0
+      ]
+    },
+    {
+      "file": "train/statue3_02/statue3_02b_000460.jpg",
+      "box": [
+        0.0,
+        0.0,
+        0.78,
+        1.0
+      ]
+    },
+    {
+      "file": "train/statue3_02/statue3_02b_000470.jpg",
+      "box": [
+        0.0,
+        0.0,
+        0.78,
+        1.0
+      ]
+    },
+    {
+      "file": "train/statue3_02/statue3_02b_000480.jpg",
+      "box": [
+        0.0,
+        0.0,
+        0.78,
+        1.0
+      ]
+    },
+    {
+      "file": "train/statue3_02/statue3_02b_000490.jpg",
+      "box": [
+        0.0,
+        0.0,
+        0.78,
+        1.0
+      ]
+    },
+    {
+      "file": "train/statue3_02/statue3_02b_000500.jpg",
+      "box": [
+        0.0,
+        0.0,
+        0.78,
+        1.0
+      ]
+    },
+    {
+      "file": "train/statue3_02/statue3_02b_000510.jpg",
+      "box": [
+        0.0,
+        0.0,
+        0.78,
+        1.0
+      ]
+    },
+    {
+      "file": "train/statue3_02/statue3_02b_000520.jpg",
+      "box": [
+        0.0,
+        0.0,
+        0.78,
+        1.0
+      ]
+    },
+    {
+      "file": "train/statue3_02/statue3_02b_000530.jpg",
+      "box": [
+        0.0,
+        0.0,
+        0.78,
+        1.0
+      ]
+    },
+    {
+      "file": "train/statue3_03/statue3_03b_000000.jpg",
+      "box": [
+        0.0,
+        0.0,
+        0.72,
+        1.0
+      ]
+    },
+    {
+      "file": "train/statue3_03/statue3_03b_000010.jpg",
+      "box": [
+        0.0,
+        0.0,
+        0.72,
+        1.0
+      ]
+    },
+    {
+      "file": "train/statue3_03/statue3_03b_000020.jpg",
+      "box": [
+        0.0,
+        0.0,
+        0.72,
+        1.0
+      ]
+    },
+    {
+      "file": "train/statue3_03/statue3_03b_000030.jpg",
+      "box": [
+        0.0,
+        0.0,
+        0.72,
+        1.0
+      ]
+    },
+    {
+      "file": "train/statue3_03/statue3_03b_000040.jpg",
+      "box": [
+        0.0,
+        0.0,
+        0.72,
+        1.0
+      ]
+    },
+    {
+      "file": "train/statue3_03/statue3_03b_000050.jpg",
+      "box": [
+        0.0,
+        0.0,
+        0.72,
+        1.0
+      ]
+    },
+    {
+      "file": "train/statue3_03/statue3_03b_000060.jpg",
+      "box": [
+        0.0,
+        0.0,
+        0.72,
+        1.0
+      ]
+    },
+    {
+      "file": "train/statue3_03/statue3_03b_000070.jpg",
+      "box": [
+        0.0,
+        0.0,
+        0.72,
+        1.0
+      ]
+    },
+    {
+      "file": "train/statue3_03/statue3_03b_000080.jpg",
+      "box": [
+        0.0,
+        0.0,
+        0.72,
+        1.0
+      ]
+    },
+    {
+      "file": "train/statue3_03/statue3_03b_000090.jpg",
+      "box": [
+        0.0,
+        0.0,
+        0.72,
+        1.0
+      ]
+    },
+    {
+      "file": "train/templebackground/backgroundb_000390.jpg",
+      "box": [
+        0.28,
+        0.18,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "file": "val/statue3_02/statue3_02_000570.jpg",
+      "box": [
+        0.0,
+        0.0,
+        0.82,
+        1.0
+      ]
+    },
+    {
+      "file": "val/statue3_02/statue3_02_000580.jpg",
+      "box": [
+        0.0,
+        0.0,
+        0.82,
+        1.0
+      ]
+    },
+    {
+      "file": "val/statue3_02/statue3_02_000590.jpg",
+      "box": [
+        0.0,
+        0.0,
+        0.82,
+        1.0
+      ]
+    },
+    {
+      "file": "val/statue3_02/statue3_02_000600.jpg",
+      "box": [
+        0.0,
+        0.0,
+        0.82,
+        1.0
+      ]
+    },
+    {
+      "file": "val/statue3_02/statue3_02_000610.jpg",
+      "box": [
+        0.0,
+        0.0,
+        0.82,
+        1.0
+      ]
+    },
+    {
+      "file": "val/statue3_02/statue3_02_000620.jpg",
+      "box": [
+        0.0,
+        0.0,
+        0.82,
+        1.0
+      ]
+    },
+    {
+      "file": "val/statue3_02/statue3_02_000630.jpg",
+      "box": [
+        0.0,
+        0.0,
+        0.82,
+        1.0
+      ]
+    },
+    {
+      "file": "val/statue3_02/statue3_02_000640.jpg",
+      "box": [
+        0.0,
+        0.0,
+        0.82,
+        1.0
+      ]
+    },
+    {
+      "file": "val/statue3_02/statue3_02_000650.jpg",
+      "box": [
+        0.0,
+        0.0,
+        0.82,
+        1.0
+      ]
+    },
+    {
+      "file": "val/statue3_02/statue3_02_000660.jpg",
+      "box": [
+        0.0,
+        0.0,
+        0.82,
+        1.0
+      ]
+    },
+    {
+      "file": "val/statue3_02/statue3_02_000670.jpg",
+      "box": [
+        0.0,
+        0.0,
+        0.82,
+        1.0
+      ]
+    },
+    {
+      "file": "val/statue3_02/statue3_02_000680.jpg",
+      "box": [
+        0.0,
+        0.0,
+        0.82,
+        1.0
+      ]
+    },
+    {
+      "file": "val/statue3_02/statue3_02_000690.jpg",
+      "box": [
+        0.0,
+        0.0,
+        0.82,
+        1.0
+      ]
+    },
+    {
+      "file": "val/templebackground/background01_000000.jpg",
+      "box": [
+        0.3,
+        0.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "file": "val/templebackground/background01_000010.jpg",
+      "box": [
+        0.3,
+        0.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "file": "val/templebackground/background01_000080.jpg",
+      "box": [
+        0.38,
+        0.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "file": "val/templebackground/background_000730.jpg",
+      "box": [
+        0.0,
+        0.0,
+        0.78,
+        1.0
+      ]
+    }
+  ]
+}

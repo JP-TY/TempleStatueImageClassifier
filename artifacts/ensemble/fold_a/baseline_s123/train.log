@@ -1,0 +1,23 @@
+stage=head epochs=8 lr=0.001 trainable=21777
+head 01/8 train_loss=1.9721 train_acc=0.5827 val_acc=0.8509 clip_acc=1.0000
+head 02/8 train_loss=0.9389 train_acc=0.8769 val_acc=0.8453 clip_acc=1.0000
+head 03/8 train_loss=0.6141 train_acc=0.9170 val_acc=0.8815 clip_acc=1.0000
+head 04/8 train_loss=0.4421 train_acc=0.9463 val_acc=0.9017 clip_acc=0.9444
+head 05/8 train_loss=0.3578 train_acc=0.9513 val_acc=0.8920 clip_acc=1.0000
+head 06/8 train_loss=0.3142 train_acc=0.9556 val_acc=0.8872 clip_acc=1.0000
+head 07/8 train_loss=0.2670 train_acc=0.9664 val_acc=0.8936 clip_acc=1.0000
+head 08/8 train_loss=0.2247 train_acc=0.9699 val_acc=0.9098 clip_acc=1.0000
+stage=finetune epochs=12 lr=0.0001 trainable=3177517
+finetune 01/12 train_loss=0.1322 train_acc=0.9843 val_acc=0.9629 clip_acc=1.0000
+finetune 02/12 train_loss=0.0646 train_acc=0.9871 val_acc=0.9670 clip_acc=1.0000
+finetune 03/12 train_loss=0.0477 train_acc=0.9885 val_acc=0.9710 clip_acc=1.0000
+finetune 04/12 train_loss=0.0345 train_acc=0.9964 val_acc=0.9686 clip_acc=1.0000
+finetune 05/12 train_loss=0.0225 train_acc=0.9964 val_acc=0.9702 clip_acc=1.0000
+finetune 06/12 train_loss=0.0149 train_acc=0.9993 val_acc=0.9694 clip_acc=1.0000
+finetune 07/12 train_loss=0.0119 train_acc=1.0000 val_acc=0.9766 clip_acc=1.0000
+finetune 08/12 train_loss=0.0154 train_acc=0.9964 val_acc=0.9799 clip_acc=1.0000
+finetune 09/12 train_loss=0.0161 train_acc=0.9964 val_acc=0.9734 clip_acc=1.0000
+finetune 10/12 train_loss=0.0100 train_acc=0.9986 val_acc=0.9799 clip_acc=1.0000
+finetune 11/12 train_loss=0.0087 train_acc=0.9979 val_acc=0.9799 clip_acc=1.0000
+finetune 12/12 train_loss=0.0098 train_acc=0.9979 val_acc=0.9863 clip_acc=1.0000
+best val_acc=0.9863 clip_majority=1.0000 saved=/home/jpty/Downloads/ChulaModel/artifacts/ensemble/fold_a/baseline_s123/best.pt

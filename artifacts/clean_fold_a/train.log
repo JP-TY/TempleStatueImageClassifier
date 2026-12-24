@@ -1,0 +1,23 @@
+stage=head epochs=8 lr=0.001 trainable=21777
+head 01/8 train_loss=1.9244 train_acc=0.6384 val_acc=0.7316 clip_acc=0.7778
+head 02/8 train_loss=0.8195 train_acc=0.9251 val_acc=0.7815 clip_acc=0.9444
+head 03/8 train_loss=0.4806 train_acc=0.9601 val_acc=0.8180 clip_acc=0.9444
+head 04/8 train_loss=0.3472 train_acc=0.9674 val_acc=0.8349 clip_acc=1.0000
+head 05/8 train_loss=0.2528 train_acc=0.9829 val_acc=0.8569 clip_acc=1.0000
+head 06/8 train_loss=0.2051 train_acc=0.9813 val_acc=0.8476 clip_acc=1.0000
+head 07/8 train_loss=0.1757 train_acc=0.9845 val_acc=0.8332 clip_acc=0.9444
+head 08/8 train_loss=0.1468 train_acc=0.9886 val_acc=0.8518 clip_acc=0.9444
+stage=finetune epochs=12 lr=0.0001 trainable=3177517
+finetune 01/12 train_loss=0.0692 train_acc=0.9935 val_acc=0.9204 clip_acc=1.0000
+finetune 02/12 train_loss=0.0194 train_acc=1.0000 val_acc=0.9382 clip_acc=1.0000
+finetune 03/12 train_loss=0.0182 train_acc=0.9967 val_acc=0.9323 clip_acc=1.0000
+finetune 04/12 train_loss=0.0089 train_acc=1.0000 val_acc=0.9331 clip_acc=1.0000
+finetune 05/12 train_loss=0.0073 train_acc=1.0000 val_acc=0.9517 clip_acc=1.0000
+finetune 06/12 train_loss=0.0050 train_acc=0.9992 val_acc=0.9534 clip_acc=1.0000
+finetune 07/12 train_loss=0.0053 train_acc=1.0000 val_acc=0.9585 clip_acc=1.0000
+finetune 08/12 train_loss=0.0037 train_acc=1.0000 val_acc=0.9594 clip_acc=1.0000
+finetune 09/12 train_loss=0.0035 train_acc=0.9992 val_acc=0.9636 clip_acc=1.0000
+finetune 10/12 train_loss=0.0025 train_acc=1.0000 val_acc=0.9543 clip_acc=1.0000
+finetune 11/12 train_loss=0.0021 train_acc=1.0000 val_acc=0.9653 clip_acc=1.0000
+finetune 12/12 train_loss=0.0041 train_acc=0.9992 val_acc=0.9610 clip_acc=1.0000
+best val_acc=0.9653 clip_majority=1.0000 saved=artifacts/clean_fold_a/best.pt
