@@ -14,7 +14,8 @@ The current evaluation headline is the three-member ensemble fold average on the
 - `predict.py` classifies one image or a burst, with an `unknown` reject rule
 - `score_test.py` scores `base_dataset/test/` when a later visit is added
 - `artifacts/` saved checkpoints, metrics, and logs
-- `statue-academic-report.pdf` academic report of the original clip-swap study
+- `statue-academic-report.pdf` earlier academic report of the original clip-swap study
+- `statue-academic-report-updated.pdf` updated academic report with the ensemble headline
 
 ## Setup
 
